@@ -7,4 +7,4 @@ This is the built app. Songs you add stay in your own browser.
 - On a computer, use Chrome or Edge.
 - On an iPad, use MIDIWeb Browser, because Safari can't reach MIDI devices.
 
-The app includes GeneralUser GS by S. Christian Collins, spessasynth and VexFlow. Their licenses are in `licenses`.
+The app includes GeneralUser GS by S. Christian Collins, spessasynth, VexFlow and the Fredoka font. Their licenses are in `licenses`.

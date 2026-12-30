@@ -1,6 +1,6 @@
 # midi-myna-app
 
-Play along with scrolling drum notation on an electronic kit, in the browser: https://rocklob.github.io/midi-myna-app/
+Play along with scrolling notation on electronic drums or a keyboard, in the browser: https://rocklob.github.io/midi-myna-app/
 
 This is the built app. Songs you add stay in your own browser.
 
